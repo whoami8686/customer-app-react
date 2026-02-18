@@ -2,11 +2,12 @@
 
 - React js vite
 - run:
-    - Open cmd, Go to workspace
-    - type: npm run dev
-    - Open your browser: http://localhost:5173/
+    - buka cmd, pergi ke workspace project ini
+    - ketik perintah berikut pada cmd: npm run dev
+    - buka browser dan ketik: http://localhost:5173/
 
 ## Rule
+- Secara default, aplikasi ini berjalan di port: 5173
 - Aplikasi ini akan terintegrasi dengan aplikasi backend (app-teller-nasabah), databasenya menjadi satu dengan app-teller-nasabah
 - NIK bertipe unik, karena tidak boleh sama setiap nasabah
 - NIK di buat disabed saat edit, field tersebut sangat penting. Untuk mencegah terjadinya manipulasi data, admin diharuskan untuk menghapus data lama dan membuat data baru jika terjadi kesalahan input pada NIK
