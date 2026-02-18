@@ -1,10 +1,17 @@
-# Tech Stack
+## Tech Stack
 
 - React js vite
 - run:
     - Open cmd, Go to workspace
     - type: npm run dev
     - Open your browser: http://localhost:5173/
+
+## Rule
+- Aplikasi ini akan terintegrasi dengan aplikasi backend (app-teller-nasabah), databasenya menjadi satu dengan app-teller-nasabah
+- NIK bertipe unik, karena tidak boleh sama setiap nasabah
+- NIK di buat disabed saat edit, field tersebut sangat penting. Untuk mencegah terjadinya manipulasi data, admin diharuskan untuk menghapus data lama dan membuat data baru jika terjadi kesalahan input pada NIK
+- Aktifitas Create, Update, Delete akan tercatat pada table teller_nasabah_audit, untuk mencatat apa saja aktifitas yang dilakukan oleh admin
+
 
 ## Nasabah Form
 
@@ -33,5 +40,4 @@
 ![NasabahForm](images/Table_teller_nasabah.png)
 
 - Table teller_nasabah_audit:
-Table ini berfungsi untuk log audit, aktifitas apa saja yang terjadi pada form Nasabah, terutama: Create, Update, Delete
 ![NasabahForm](images/Table_teller_nasabah_audit.png)
